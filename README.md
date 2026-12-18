@@ -28,3 +28,10 @@ make test    # curl the echo service through the gateway
 
 - A running cluster with a Gateway API implementation exposing a
   `shared-gateway` in the `gateway-system` namespace.
+
+## Related Repositories
+
+- [infra](https://github.com/spelcaster/k8s-homelab-infra) - k8s cluster
+  infrastructure
+- [ai](https://github.com/spelcaster/k8s-homelab-ai) - ai skills, subagents,
+  etc used in common between service and infra repositories
